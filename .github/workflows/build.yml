@@ -1,0 +1,43 @@
+name: Build nx-hbmenu (Korean)
+
+on:
+  push:
+    branches: [ master, korean-patch ]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    container: devkitpro/devkita64:latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Prepare build environment
+        run: |
+          git config --global --add safe.directory "$GITHUB_WORKSPACE"
+          # assets.zip(romfs) 생성에 zip 명령이 필요합니다.
+          if ! command -v zip >/dev/null 2>&1; then
+            apt-get update && apt-get install -y --no-install-recommends zip
+          fi
+          # 이미지에 이미 들어 있으면 건너뜁니다(--needed).
+          dkp-pacman -Sy --needed --noconfirm deko3d switch-libconfig switch-libjpeg-turbo switch-freetype switch-physfs || true
+
+      - name: Build
+        run: make nx -j"$(nproc)"
+
+      - name: Collect output
+        run: |
+          mkdir -p dist
+          cp ./*.nro dist/hbmenu.nro
+          ls -l dist
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: nx-hbmenu-ko
+          path: dist/hbmenu.nro
