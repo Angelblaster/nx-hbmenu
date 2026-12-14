@@ -40,7 +40,7 @@ const char* const g_strings[StrId_Max][17] =
         STR_JP("ロード中…"),
         STR_PT("Carregando…"),
         STR_NL("Laden…"),
-        STR_KO("로딩 중…"),
+        STR_KO("불러오는 중…"),
         STR_RU("Загрузка…"),
         STR_ZH_HANS("加载中…"),
         STR_ZH_HANT("載入中…"),
@@ -66,7 +66,7 @@ const char* const g_strings[StrId_Max][17] =
         STR_JP("フォルダ"),
         STR_PT("Directório"),
         STR_NL("Map"),
-        STR_KO("디렉토리"),
+        STR_KO("폴더"),
         STR_RU("Директория"),
         STR_ZH_HANS("文件夹"),
         STR_ZH_HANT("資料夾"),
@@ -98,7 +98,7 @@ const char* const g_strings[StrId_Max][17] =
         STR_JP("作者不明"),
         STR_PT("Autor Desconhecido"),
         STR_NL("Auteur onbekend"),
-        STR_KO("알 수 없는 개발자"),
+        STR_KO("알 수 없는 제작자"),
         STR_RU("Неизвестный автор"),
         STR_ZH_HANS("未知作者"),
         STR_ZH_HANT("作者未知"),
@@ -199,8 +199,8 @@ const char* const g_strings[StrId_Max][17] =
         ),
         STR_KO(
             "SD 카드에서 애플리케이션을 찾을 수 없습니다.\n"
-            "SD 카드 최상위에 /switch 폴더가 있고\n"
-            "애플리케이션이 포함되어 있는지 확인하세요."
+            "SD 카드 최상위에 /switch 폴더가 있는지,\n"
+            "그 안에 애플리케이션이 들어 있는지 확인해 주세요.\n"
         ),
         STR_PT(
             "Nenhuma aplicação foi encontrada no cartão SD.\n"
@@ -239,7 +239,7 @@ const char* const g_strings[StrId_Max][17] =
         STR_FR("La dernière application a retourné une erreur:"),
         STR_IT("L'ultima applicazione ha restituito un errore:"),
         STR_JP("直前に実行したアプリでエラーが発生しました:"),
-        STR_KO("최근 애플리케이션에서 오류가 발생했습니다:"),
+        STR_KO("마지막으로 실행한 애플리케이션이 오류를 반환했습니다:"),
         STR_ZH_HANS("程序运行后出现错误:"),
         STR_ZH_HANT("程式執行後出現錯誤:"),
         STR_RU("Последнее приложение вернуло ошибку:"),
@@ -252,7 +252,7 @@ const char* const g_strings[StrId_Max][17] =
         STR_FR("Erreur au lancement de l'application:"),
         STR_IT("Errore nell'avvio dell'applicazione:"),
         STR_ES("No se ha podido iniciar la aplicación:"),
-        STR_KO("애플리케이션을 시작하지 못했습니다:"),
+        STR_KO("애플리케이션을 실행하지 못했습니다:"),
         STR_ZH_HANS("运行程序时发生错误:"),
         STR_ZH_HANT("執行程式時發生錯誤:"),
         STR_RU("Не удалось запустить приложение:"),
@@ -266,7 +266,7 @@ const char* const g_strings[StrId_Max][17] =
         STR_FR("Auteur"),
         STR_IT("Autore"),
         STR_JP("作者"),
-        STR_KO("개발자"),
+        STR_KO("제작자"),
         STR_PT("Autor"),
         STR_NL("Auteur"),
         STR_RU("Автор"),
@@ -330,7 +330,7 @@ const char* const g_strings[StrId_Max][17] =
         STR_FR("Retour"),
         STR_IT("Indietro"),
         STR_JP("戻る"),
-        STR_KO("뒤로가기"),
+        STR_KO("뒤로"),
         STR_PT("Regressar"),
         STR_NL("Terug"),
         STR_RU("Назад"),
@@ -372,7 +372,7 @@ const char* const g_strings[StrId_Max][17] =
         STR_ES("Agregar a favoritos"),
         STR_IT("Aggiungi ai preferiti"),
         STR_FR("Ajouter aux favoris"),
-        STR_KO("즐겨찾기에 추가"),
+        STR_KO("즐겨찾기 추가"),
         STR_ZH_HANS("收藏"),
         STR_RU("Добавить в избранное"),
     },
@@ -383,7 +383,7 @@ const char* const g_strings[StrId_Max][17] =
         STR_ES("Borrar de favoritos"),
         STR_IT("Rimuovi dai preferiti"),
         STR_FR("Retirer des favoris"),
-        STR_KO("즐겨찾기에 삭제"),
+        STR_KO("즐겨찾기 해제"),
         STR_ZH_HANS("取消收藏"),
         STR_RU("Удалить из избранного")
     },
@@ -410,7 +410,7 @@ const char* const g_strings[StrId_Max][17] =
         STR_ES("El tema no se pudo aplicar porque se ha producido un error."),
         STR_IT("Il tema non è stato applicato a causa di un errore."),
         STR_JP("エラーが発生したため、テーマを適用できませんでした。"),
-        STR_KO("오류가 발생 했기 때문에 테마를 적용할 수 없습니다."),
+        STR_KO("오류가 발생하여 테마를 적용할 수 없습니다."),
         STR_ZH_HANS("由于发生错误, 无法应用主题。"),
         STR_ZH_HANT("出現錯誤，無法套用主題。"),
         STR_RU("Тема не может быть применена из-за возникшей ошибки."),
@@ -837,7 +837,7 @@ const char* const g_strings[StrId_Max][17] =
         STR_FR("Le programme nxlink est indisponible."),
         STR_IT("Il caricamento programmi nxlink non è disponibile."),
         STR_JP("nxlinkネットローダは現在利用できません。"),
-        STR_KO("현재 네트워크 로더는 사용이 불가합니다."),
+        STR_KO("현재 네트워크 로더를 사용할 수 없습니다."),
         STR_PT("O carregador de programas está de momento indisponível."),
         STR_NL("De netwerk lader is niet beschikbaar."),
         STR_RU("NetLoader в настоящее время недоступен."),
@@ -853,7 +853,7 @@ const char* const g_strings[StrId_Max][17] =
         STR_FR("Une erreur s'est produite.\nDétails techniques : [%s:%d]"),
         STR_IT("Si è verificato un errore.\nDettagli tecnici : [%s:%d]"),
         STR_JP("エラーが発生しました。\n技術的な詳細：[%s:%d]"),
-        STR_KO("오류가 발생했습니다.\n기술적인 세부사항: [%s:%d]"),
+        STR_KO("오류가 발생했습니다.\n기술 정보: [%s:%d]"),
         STR_PT("Ocorreu um erro.\nDetalhes técnicos: [%s:%d]"),
         STR_NL("Er is een fout opgetreden\nTechnische details: [%s:%d]"),
         STR_RU("Произошла ошибка.\nТехнические подробности: [%s:%d]"),
@@ -869,7 +869,7 @@ const char* const g_strings[StrId_Max][17] =
         STR_IT("Disconnesso, in attesa della connessione…"),
         STR_ES("Desconectado, esperando a la red..."),
         STR_JP("オフラインです。ネットワーク接続を待っています…"),
-        STR_KO("연결 끊김, 네트워크 기다리는 중…"),
+        STR_KO("오프라인 상태입니다. 네트워크 연결을 기다리는 중…"),
         STR_ZH_HANS("无法连接网络，等待网络连接…"),
         STR_ZH_HANT("目前已離線，等待網路連線…"),
         STR_RU("Оффлайн, ожидание сети…"),
@@ -902,7 +902,7 @@ const char* const g_strings[StrId_Max][17] =
             "IPアドレス：%lu.%lu.%lu.%lu, ポート番号：%d"
         ),
         STR_KO(
-            "nxlink의 연결을 대기중…\n"
+            "nxlink 연결을 기다리는 중…\n"
             "IP 주소: %lu.%lu.%lu.%lu, 포트: %d"
         ),
         STR_PT(
@@ -955,7 +955,7 @@ const char* const g_strings[StrId_Max][17] =
         ),
         STR_KO(
             "전송 중…\n"
-            "%zu / %zu KiB 쓰여짐"
+            "%zu / %zu KiB 기록됨"
         ),
         STR_PT(
             "A transferir…\n"
@@ -984,6 +984,10 @@ const char* const g_strings[StrId_Max][17] =
         STR_EN(
             "This application does not support the current ABI.\n"
             "Expect compatibility issues.\n"
+        ),
+        STR_KO(
+            "이 애플리케이션은 현재 ABI를 지원하지 않습니다.\n"
+            "호환성 문제가 발생할 수 있습니다.\n"
         ),
     },
 };
